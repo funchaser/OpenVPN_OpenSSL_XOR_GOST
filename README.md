@@ -18,7 +18,11 @@ https://github.com/funchaser/OpenVPN_OpenSSL_XOR_GOST/releases/download/collecti
 xor-patched OpenVPN version 2.6.23 for Windows (dco-enabled):
 https://github.com/funchaser/OpenVPN_OpenSSL_XOR_GOST/releases/download/collection_3/openvpn-2.6.23-mingw.zip
 
-A small bonus for those who need it - openssl v3.6.3 for Linux & Windows GOST patched & enabled; instructions, sample client and server configs, sample log.
+A small bonus for those who need it - openssl v3.6.5 for Linux & Windows GOST patched & enabled; instructions, sample client and server configs, sample log.
+
+https://github.com/funchaser/OpenVPN_OpenSSL_XOR_GOST/releases/download/collection_3/openssl-3.6.5.zip
+
+https://github.com/funchaser/OpenVPN_OpenSSL_XOR_GOST/releases/download/collection_3/openssl-3.6.5-mingw.zip
 
 Xor-patched OpenVPN version 2.6.23 for Android (GOST - patched & enabled):
 https://github.com/funchaser/OpenVPN_OpenSSL_XOR_GOST/releases/download/collection_3/main-ui-ovpn23-universal-release.apk
@@ -28,17 +32,17 @@ To check GOST, you can use the configs from the examples, but add the following 
 
 Если у кого-то есть желание протестировать:
 
-Прикрепляю версию патчей от Claude.ai + откомпилированные версии openvpn-2.6.21 (linux and windows only) & kmod-ovpn-dco
+Прикрепляю версию патчей от Claude.ai + откомпилированные версии openvpn-2.6.23 (linux and windows only) & kmod-ovpn-dco
 ( only for Linux kernel < 6.16 !!! - подробнее здесь: https://github.com/OpenVPN/ovpn-dco )
     
 DCO патчи и драйвер для linux
 
-xor-patched OpenVPN версия 2.6.21 для linux (dco-enabled):
+xor-patched OpenVPN версия 2.6.23 для linux (dco-enabled):
 
-xor-patched OpenVPN версия 2.6.21 для windows (dco-enabled):
+xor-patched OpenVPN версия 2.6.23 для windows (dco-enabled):
 
-маленький бонус для тех, кому надо - openssl v 3.6.3 для linux & windows GOST patched & enabled; инструкция, пример конфигов клиента и сервера, образец лога.
+маленький бонус для тех, кому надо - openssl v 3.6.5 для linux & windows GOST patched & enabled; инструкция, пример конфигов клиента и сервера, образец лога.
 
-xor-patched OpenVPN версия 2.6.21 для Android (GOST - patched & enabled)
+xor-patched OpenVPN версия 2.6.23 для Android (GOST - patched & enabled)
 
 для проверки ГОСТ можно использовать конфиги из примеров, только добавить в клиенте строчку: <b>providers default legacy gostprov</b>
