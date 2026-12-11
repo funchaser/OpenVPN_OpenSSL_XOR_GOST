@@ -4,7 +4,7 @@
 
 If anyone wants to test:
 
-I'm attaching the patch version from Claude.ai + compiled versions of openvpn-2.6.21 (Linux and Windows only) & kmod-ovpn-dco (only for Linux kernel < 6.16!!! - more details here: https://github.com/OpenVPN/ovpn-dco)
+I'm attaching the patch version from Claude.ai + compiled versions of openvpn-2.6.23 (Linux and Windows only) & kmod-ovpn-dco (only for Linux kernel < 6.16!!! - more details here: https://github.com/OpenVPN/ovpn-dco)
 
 DCO patches and driver for Linux:
 
